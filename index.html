@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arduino UNO - Smart Traffic Light System</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+}
+
+header {
+    background-color: #d62828;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+nav {
+    background-color: #003049;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+section {
+    padding: 40px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+h2 {
+    color: #d62828;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+ul {
+    line-height: 1.8;
+}
+
+footer {
+    background-color: #003049;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+
+button {
+    background-color: #d62828;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #a4161a;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Arduino UNO Project</h1>
+<p>Smart Traffic Light System</p>
+</header>
+
+<nav>
+<a href="#overview">Overview</a>
+<a href="#components">Components</a>
+<a href="#working">Working</a>
+<a href="#code">Code Logic</a>
+</nav>
+
+<section id="overview">
+<h2>Project Overview</h2>
+<div class="card">
+<p>
+This project simulates a real traffic light system using Arduino UNO.
+Three LEDs (Red, Yellow, Green) are controlled with timed delays
+to manage vehicle movement safely.
+</p>
+</div>
+</section>
+
+<section id="components">
+<h2>Components Used</h2>
+<div class="card">
+<ul>
+<li>Arduino UNO</li>
+<li>Red LED</li>
+<li>Yellow LED</li>
+<li>Green LED</li>
+<li>3 x 220Ω Resistors</li>
+<li>Breadboard</li>
+<li>Jumper wires</li>
+</ul>
+</div>
+</section>
+
+<section id="working">
+<h2>How It Works</h2>
+<div class="card">
+<ol>
+<li>Red LED turns ON (Stop)</li>
+<li>Green LED turns ON (Go)</li>
+<li>Yellow LED turns ON (Wait)</li>
+<li>Cycle repeats continuously</li>
+</ol>
+</div>
+</section>
+
+<section id="code">
+<h2>Arduino Code Logic</h2>
+<div class="card">
+<p>
+The Arduino uses digital output pins to control LEDs.
+Each LED is turned ON and OFF using delay() function
+to simulate real traffic light timing.
+</p>
+<button onclick="showMessage()">Click to Test Button</button>
+</div>
+</section>
+
+<footer>
+<p>© 2026 Arduino UNO Project | Hosted on GitHub Pages</p>
+</footer>
+
+<script>
+function showMessage() {
+    alert("Your Smart Traffic Light Website is Working!");
+}
+</script>
+
+</body>
+</html>
