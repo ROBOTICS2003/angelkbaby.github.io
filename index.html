@@ -3,90 +3,33 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Arduino UNO - Smart Traffic Light System</title>
+<title>ANGEL KALLUMALEKUDY BABY | Smart Traffic Light System</title>
 
 <style>
-body {
-    margin: 0;
-    font-family: Arial, sans-serif;
-    background-color: #f4f6f9;
-    color: #333;
-}
-
-header {
-    background-color: #d62828;
-    color: white;
-    padding: 25px;
-    text-align: center;
-}
-
-nav {
-    background-color: #003049;
-    padding: 10px;
-    text-align: center;
-}
-
-nav a {
-    color: white;
-    text-decoration: none;
-    margin: 0 15px;
-    font-weight: bold;
-}
-
-nav a:hover {
-    text-decoration: underline;
-}
-
-section {
-    padding: 40px;
-    max-width: 1000px;
-    margin: auto;
-}
-
-h2 {
-    color: #d62828;
-}
-
-.card {
-    background: white;
-    padding: 20px;
-    margin-top: 20px;
-    border-radius: 8px;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
-}
-
-ul {
-    line-height: 1.8;
-}
-
-footer {
-    background-color: #003049;
-    color: white;
-    text-align: center;
-    padding: 15px;
-    margin-top: 40px;
-}
-
-button {
-    background-color: #d62828;
-    color: white;
-    padding: 10px 20px;
-    border: none;
-    border-radius: 5px;
-    cursor: pointer;
-}
-
-button:hover {
-    background-color: #a4161a;
-}
+/* Global Styles */
+body { margin:0; font-family:'Segoe UI', sans-serif; background:#f4f6f9; color:#333; scroll-behavior:smooth;}
+header { background: linear-gradient(135deg, #0f2027, #203a43, #2c5364); color:white; text-align:center; padding:70px 20px;}
+header h1 { font-size:40px; margin:0;}
+header p { font-size:20px; margin-top:10px;}
+nav { background:#111; text-align:center; padding:15px; position:sticky; top:0;}
+nav a { color:white; text-decoration:none; margin:0 20px; font-size:18px; transition:0.3s;}
+nav a:hover { color:#00d4ff;}
+section { padding:60px 10%; }
+.section-title { text-align:center; font-size:32px; margin-bottom:40px; color:#2c5364;}
+.card { background:white; padding:25px; margin-bottom:25px; border-radius:12px; box-shadow:0 4px 20px rgba(0,0,0,0.1); transition:0.3s;}
+.card:hover { transform:translateY(-6px);}
+iframe { border-radius:10px; margin-top:15px;}
+footer { background:#111; color:white; text-align:center; padding:20px;}
+button { background:#d62828; color:white; padding:10px 20px; border:none; border-radius:5px; cursor:pointer;}
+button:hover { background:#a4161a;}
 </style>
 </head>
 
 <body>
 
 <header>
-<h1>Arduino UNO Project</h1>
-<p>Smart Traffic Light System</p>
+<h1>ANGEL KALLUMALEKUDY BABY</h1>
+<p>Smart Traffic Light System | Arduino UNO Project | ROBOTIKA 2026</p>
 </header>
 
 <nav>
@@ -94,21 +37,19 @@ button:hover {
 <a href="#components">Components</a>
 <a href="#working">Working</a>
 <a href="#code">Code Logic</a>
+<a href="#projects">Simulation</a>
+<a href="#contact">Contact</a>
 </nav>
 
 <section id="overview">
-<h2>Project Overview</h2>
+<h2 class="section-title">Project Overview</h2>
 <div class="card">
-<p>
-This project simulates a real traffic light system using Arduino UNO.
-Three LEDs (Red, Yellow, Green) are controlled with timed delays
-to manage vehicle movement safely.
-</p>
+<p>This project simulates a real traffic light system using Arduino UNO. Three LEDs (Red, Yellow, Green) are controlled with timed delays to manage vehicle movement safely.</p>
 </div>
 </section>
 
 <section id="components">
-<h2>Components Used</h2>
+<h2 class="section-title">Components Used</h2>
 <div class="card">
 <ul>
 <li>Arduino UNO</li>
@@ -123,7 +64,7 @@ to manage vehicle movement safely.
 </section>
 
 <section id="working">
-<h2>How It Works</h2>
+<h2 class="section-title">How It Works</h2>
 <div class="card">
 <ol>
 <li>Red LED turns ON (Stop)</li>
@@ -135,26 +76,33 @@ to manage vehicle movement safely.
 </section>
 
 <section id="code">
-<h2>Arduino Code Logic</h2>
+<h2 class="section-title">Arduino Code Logic</h2>
 <div class="card">
-<p>
-The Arduino uses digital output pins to control LEDs.
-Each LED is turned ON and OFF using delay() function
-to simulate real traffic light timing.
-</p>
-<button onclick="showMessage()">Click to Test Button</button>
+<p>The Arduino uses digital output pins to control LEDs. Each LED is turned ON and OFF using delay() function to simulate real traffic light timing.</p>
+<button onclick="alert('Traffic Light Test Successful!')">Click to Test Button</button>
+</div>
+</section>
+
+<section id="projects">
+<h2 class="section-title">Simulation / Demo</h2>
+<div class="card">
+<p>View or simulate the traffic light system in Wokwi:</p>
+<!-- Replace link below with your actual Wokwi project -->
+<iframe src="https://wokwi.com/projects/placeholder" width="100%" height="400"></iframe>
+</div>
+</section>
+
+<section id="contact">
+<h2 class="section-title">Contact</h2>
+<div class="card">
+<p><strong>Email:</strong> angelkbaby1234@gmail.com</p>
+<p><strong>GitHub:</strong> <a href="https://github.com/ROBOTICS2003" target="_blank">https://github.com/ROBOTICS2003</a></p>
 </div>
 </section>
 
 <footer>
-<p>© 2026 Arduino UNO Project | Hosted on GitHub Pages</p>
+<p>© 2026 ANGEL KALLUMALEKUDY BABY | ROBOTIKA Portfolio</p>
 </footer>
-
-<script>
-function showMessage() {
-    alert("Your Smart Traffic Light Website is Working!");
-}
-</script>
 
 </body>
 </html>
